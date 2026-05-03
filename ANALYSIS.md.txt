@@ -1,0 +1,20 @@
+
+# Cause of Exception
+
+ConcurrentModification Exception occurs when a collection is structurally modified while doing an iteration.
+
+# for example - While traversing on a list Suppose if We have deleted or added one element.
+
+
+# The code Pattern Responsible
+
+ The most likely pattern at line  142 is modifying a list inside a for-each loop.
+
+
+ # Minimal Fix.
+
+Use an iterator to safely delete  elements during iteration.
+
+
+
+
